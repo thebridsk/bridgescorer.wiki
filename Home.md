@@ -2,9 +2,9 @@
 
 The Bridge Scorekeeper is a Java program that creates a web site that can be used to keep score of a bridge game.  It supports
 
-- [Scoring Duplicate Bridge](Duplicate)
-- [Scoring Chicago Bridge](Chicago)
-- [Scoring Rubber Bridge](Rubber)
+- Duplicate Bridge
+- Chicago Bridge
+- Rubber Bridge
  
  A computer running Windows, MacOS, or Linux is needed to run the server.  Then any browser on any device can be used to access the server.
 
@@ -69,22 +69,9 @@ This will create some shell scripts that will help in managing the server.
 
 To update the server to the latest version, issue the command
 
-    java -jar <currentjarfile> update
+    update
 
-This will download the latest version jar file.  When this completes, delete the old jar file or move it to another directory.  The command will type out the new name of the jar file.  Then issue:
-
-    java -jar <latestjarfile> install
-    
-This will copy the shells scripts again, to pick up any changes in the scripts.  
-
-If you currently have version 1.0.2 installed, and you want the latest version, then issue the following commands:
-
-    java -jar bridgescorer-server-assembly-1.0.2-dd1a645aa063474956561c7140fcfdf20f7d2b34.jar update
-    
-if this downloads a new version, from the console output of the update command, see what the new jar file name is.  Then issue:
-    
-    move bridgescorer-server-assembly-1.0.2-dd1a645aa063474956561c7140fcfdf20f7d2b34.jar save\
-    java -jar <latestjarfile> install
+This will download the latest version jar file, move the old version jar to the save directory, and it will run the install command.
 
 ## Running the Server
 
@@ -99,6 +86,8 @@ The home page
 <table><tr><td><img src="images/HomePage.png" /></td></tr></table>
 
 that is displayed when the server is started also shows the web address, URL, that is needed to connect to the server from iPads and tablets.
+
+For help on how to use the application, hit the `Help` button on the home page.
 
 ## From iPads and Tablets
 
