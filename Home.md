@@ -106,3 +106,4 @@ Be sure to stop the network when you are done playing.
 
     netsh wlan stop hostednetwork
     
+The netsh command now requires admin privilege to run.
