@@ -21,21 +21,25 @@ You will need Java 8 to run the server.  For the client, any browser can be used
 
 Download the jar from the [latest release](../releases/latest) into a new folder.
 
-Check the SHA256 hash of the downloaded jar.  The hash is the contained in the file with an extension of `.sha256`.  Download this file into the same directory as the jar file, then run, on Mac or Linux:
+Check the SHA256 hash of the downloaded jar.  The hash is the contained in the file with an extension of `.sha256`.  Download this file into the same directory as the jar file, then run, on Mac:
 
-    sha256sum -c <jarfile>.sha256
+    shasum -a 256 -b -c <jarfile>.sha256
+
+on Linux:
+
+    sha256sum -b -c <jarfile>.sha256
 
 This will print out a line indicating whether the file is OK.
 
 For example: for release v1.0.2 the command would be
 
-    sha256sum -c bridgescorer-server-assembly-1.0.2-dd1a645aa063474956561c7140fcfdf20f7d2b34.jar.sha256
+    sha256sum -b -c bridgescorer-server-assembly-1.0.2-dd1a645aa063474956561c7140fcfdf20f7d2b34.jar.sha256
 
 On Windows the command 
 
     certUtil -hashfile <jarfile>  SHA256
 
-can be use.  Then compare the SHA256 hash that is printed out with the hash in in the `.sha256` file. 
+can be used.  Then compare the SHA256 hash that is printed out with the hash in in the `.sha256` file. 
 
     certUtil -hashfile bridgescorer-server-assembly-1.0.2-dd1a645aa063474956561c7140fcfdf20f7d2b34.jar SHA256
 
@@ -67,17 +71,21 @@ This will create some shell scripts that will help in managing the server.
 
 ## Updating the Server
 
-To update the server to the latest version, issue the command
+To update the server to the latest version, on Windows issue the command
 
     update
+
+On linux or Mac issue the command:
+
+    ./update
 
 This will download the latest version jar file, move the old version jar to the save directory, and it will run the install command.
 
 ## Running the Server
 
-To run the server, all you need to do is execute the `server` command in the directory that you just installed the code in.  This will also start a browser on the home page of the server.
+To run the server, all you need to do on Windows is execute the `server` command in the directory that you just installed the code in. On linux or Mac, execute `./server`.  This will also start a browser on the home page of the server.
 
-To stop the server, execute the command `server --shutdown`.
+To stop the server, on Windows execute the command `server --shutdown`.  On linux or Mac issue the command `./server --shutdown`.
 
 ## Home Page
 
