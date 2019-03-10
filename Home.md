@@ -10,8 +10,12 @@ The Bridge Scorekeeper is a Java program that creates a web site that can be use
 
 There is no security in this program, and can only be used in a friendly setting.  There is nothing that will prevent anyone from looking up the scores while play is still going on.
 
-In the friendly bridge group I'm in, we use a Windows tablet computer to run the server.  The tablet computer can also create a [WiFi hotspot](#wifi) to allow other devices to connect to it.
+In the friendly bridge group I'm in, we use a Windows tablet computer to run the server, it is used at one of the tables to enter scores.  At the other table an iPad is used.  The tablet computer can also create a [WiFi hotspot](#wifi) to allow other devices to connect to it.
 
+## Demo and Help
+
+A demo of the program is [here](https://thebridsk.github.io/bridgescorerdemo/public/demo.html).
+The help for the program is [here](https://thebridsk.github.io/bridgescorerdemo/help/introduction.html).
 
 ## Prereqs
 
